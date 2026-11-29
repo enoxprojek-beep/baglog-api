@@ -13,12 +13,12 @@ app = Flask(__name__)
 CORS(app)
 
 MODEL_PATH = 'model_baglog_cnn.h5'
-GDRIVE_FILE_ID = '1_PYaxjs5w89yeOTEiqlfhIPtz1AuwkeG'
+GDRIVE_FILE_ID = '1SF_Eg0Se9f_RqyPQahPhwhM0Qg_Eue7n'
 
 # Unduh model dari Google Drive jika belum ada di server Railway
 if not os.path.exists(MODEL_PATH):
     print("Mengunduh model dari Google Drive...")
-    url = 'https://drive.google.com/uc?id=1_PYaxjs5w89yeOTEiqlfhIPtz1AuwkeG'
+    url = 'https://drive.google.com/file/d/1SF_Eg0Se9f_RqyPQahPhwhM0Qg_Eue7n/view?usp=drive_link'
     gdown.download(url, MODEL_PATH, quiet=False)
 
 # Load Model Keras/TensorFlow
